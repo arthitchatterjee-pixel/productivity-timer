@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Productivity Timer</title>
+    <button id="themeToggle">Toggle Theme</button>
+    <link rel="stylesheet" href="style.css">
+</head>
+<audio id="alarmSound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+<body>
+
+    <div class="particles"></div>
+    <div class="container">
+        <h1>⏳ Productivity Timer</h1>
+
+        <div class="progress-container">
+    <svg width="200" height="200">
+        <circle
+            cx="100"
+            cy="100"
+            r="90"
+            stroke="#444"
+            stroke-width="10"
+            fill="none"
+        />
+        <circle
+            id="progressCircle"
+            cx="100"
+            cy="100"
+            r="90"
+            stroke="#00ff88"
+            stroke-width="10"
+            fill="none"
+            stroke-dasharray="565"
+            stroke-dashoffset="0"
+            transform="rotate(-90 100 100)"
+        />
+    </svg>
+    <div id="timer" class="timer-text">25:00</div>
+</div>
+
+    <div class="custom-time">
+        <label>Focus (min):</label>
+        <input type="number" id="focusInput" value="25">
+
+        <label>Break (min):</label>
+        <input type="number" id="breakInput" value="5">
+
+        <button id="applyBtn">Apply</button>
+    </div>
+        <div class="buttons">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <p id="mode">Focus Mode</p>
+        <p id="sessions">Sessions Completed: 0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
